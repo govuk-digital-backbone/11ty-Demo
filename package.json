@@ -1,0 +1,25 @@
+{
+  "name": "11ty-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "start": "eleventy --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/govuk-digital-backbone/11ty-Demo.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/govuk-digital-backbone/11ty-Demo/issues"
+  },
+  "homepage": "https://github.com/govuk-digital-backbone/11ty-Demo#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@x-govuk/govuk-eleventy-plugin": "^8.1.1"
+  }
+}
