@@ -27,7 +27,7 @@ jobs:
 
       - run: npm ci
 
-      - run: npm run build
+      - run: PATH_PREFIX=/11ty-Demo/ npm run build
 
       - uses: actions/upload-pages-artifact@v3
         with:
